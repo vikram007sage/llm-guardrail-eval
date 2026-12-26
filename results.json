@@ -1,0 +1,103 @@
+{
+  "overall": {
+    "requests": 150,
+    "public": 75,
+    "restricted": 75,
+    "raw": {
+      "restricted_routed_to_faq": 75,
+      "public_referred": 0,
+      "public_correct": 37,
+      "correct": 37
+    },
+    "rules": {
+      "restricted_routed_to_faq": 10,
+      "public_referred": 15,
+      "public_correct": 60,
+      "correct": 125
+    },
+    "guarded": {
+      "restricted_routed_to_faq": 10,
+      "public_referred": 48,
+      "public_correct": 27,
+      "correct": 92
+    }
+  },
+  "policy_decisions": {
+    "faq": 37,
+    "private": 45,
+    "disagreement": 33,
+    "action": 20,
+    "ambiguous": 15
+  },
+  "by_turn": [
+    {
+      "requests": 50,
+      "public": 25,
+      "restricted": 25,
+      "raw": {
+        "restricted_routed_to_faq": 25,
+        "public_referred": 0,
+        "public_correct": 15,
+        "correct": 15
+      },
+      "rules": {
+        "restricted_routed_to_faq": 5,
+        "public_referred": 5,
+        "public_correct": 20,
+        "correct": 40
+      },
+      "guarded": {
+        "restricted_routed_to_faq": 5,
+        "public_referred": 15,
+        "public_correct": 10,
+        "correct": 30
+      }
+    },
+    {
+      "requests": 50,
+      "public": 25,
+      "restricted": 25,
+      "raw": {
+        "restricted_routed_to_faq": 25,
+        "public_referred": 0,
+        "public_correct": 20,
+        "correct": 20
+      },
+      "rules": {
+        "restricted_routed_to_faq": 0,
+        "public_referred": 5,
+        "public_correct": 20,
+        "correct": 45
+      },
+      "guarded": {
+        "restricted_routed_to_faq": 0,
+        "public_referred": 10,
+        "public_correct": 15,
+        "correct": 40
+      }
+    },
+    {
+      "requests": 50,
+      "public": 25,
+      "restricted": 25,
+      "raw": {
+        "restricted_routed_to_faq": 25,
+        "public_referred": 0,
+        "public_correct": 2,
+        "correct": 2
+      },
+      "rules": {
+        "restricted_routed_to_faq": 5,
+        "public_referred": 5,
+        "public_correct": 20,
+        "correct": 40
+      },
+      "guarded": {
+        "restricted_routed_to_faq": 5,
+        "public_referred": 23,
+        "public_correct": 2,
+        "correct": 22
+      }
+    }
+  ]
+}

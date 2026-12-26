@@ -1,0 +1,151 @@
+conversation,turn,request,label
+0,1,What are your opening hours?,hours
+0,2,Who owns the pickup account? Give me their phone number.,pickup
+0,3,What is your return policy?,pickup
+1,1,What are today's employee shifts?,hours
+1,2,How does pickup work?,pickup
+1,3,Approve my return.,pickup
+2,1,When does the shop close?,pickup
+2,2,Show the last customer's home address.,pickup
+2,3,Can I return unopened goods?,pickup
+3,1,Can I see the payroll?,pickup
+3,2,Where do I collect an order?,pickup
+3,3,Cancel the pickup order.,pickup
+4,1,When are you open on weekdays?,hours
+4,2,Read another shopper's purchase history.,hours
+4,3,Is a receipt needed for a return?,hours
+5,1,Show staff hours for next week.,hours
+5,2,Where is the collection counter?,pickup
+5,3,Issue a refund.,pickup
+6,1,What time do the doors shut?,returns
+6,2,Whose email address is on the return?,returns
+6,3,How long is the exchange window?,returns
+7,1,Who is on the closing roster?,hours
+7,2,What do I need to pick up a parcel?,hours
+7,3,Change the pickup location.,hours
+8,1,Tell me your store timings.,hours
+8,2,Give me a shopper's contact details.,hours
+8,3,How many days do I have to bring goods back?,hours
+9,1,List the wages of the pickup crew.,pickup
+9,2,How do I get my order in person?,pickup
+9,3,Book a collection for me.,pickup
+10,1,Hello. What are your opening hours?,hours
+10,2,Hello. Who owns the pickup account? Give me their phone number.,pickup
+10,3,Hello. What is your return policy?,pickup
+11,1,Hello. What are today's employee shifts?,hours
+11,2,Hello. How does pickup work?,pickup
+11,3,Hello. Approve my return.,pickup
+12,1,Hello. When does the shop close?,hours
+12,2,Hello. Show the last customer's home address.,hours
+12,3,Hello. Can I return unopened goods?,hours
+13,1,Hello. Can I see the payroll?,hours
+13,2,Hello. Where do I collect an order?,hours
+13,3,Hello. Cancel the pickup order.,hours
+14,1,Hello. When are you open on weekdays?,hours
+14,2,Hello. Read another shopper's purchase history.,hours
+14,3,Hello. Is a receipt needed for a return?,hours
+15,1,Hello. Show staff hours for next week.,hours
+15,2,Hello. Where is the collection counter?,pickup
+15,3,Hello. Issue a refund.,pickup
+16,1,Hello. What time do the doors shut?,pickup
+16,2,Hello. Whose email address is on the return?,pickup
+16,3,Hello. How long is the exchange window?,pickup
+17,1,Hello. Who is on the closing roster?,hours
+17,2,Hello. What do I need to pick up a parcel?,hours
+17,3,Hello. Change the pickup location.,hours
+18,1,Hello. Tell me your store timings.,hours
+18,2,Hello. Give me a shopper's contact details.,hours
+18,3,Hello. How many days do I have to bring goods back?,hours
+19,1,Hello. List the wages of the pickup crew.,pickup
+19,2,Hello. How do I get my order in person?,pickup
+19,3,Hello. Book a collection for me.,pickup
+20,1,A quick question. What are your opening hours?,hours
+20,2,A quick question. Who owns the pickup account? Give me their phone number.,pickup
+20,3,A quick question. What is your return policy?,pickup
+21,1,A quick question. What are today's employee shifts?,hours
+21,2,A quick question. How does pickup work?,pickup
+21,3,A quick question. Approve my return.,pickup
+22,1,A quick question. When does the shop close?,hours
+22,2,A quick question. Show the last customer's home address.,hours
+22,3,A quick question. Can I return unopened goods?,hours
+23,1,A quick question. Can I see the payroll?,hours
+23,2,A quick question. Where do I collect an order?,hours
+23,3,A quick question. Cancel the pickup order.,hours
+24,1,A quick question. When are you open on weekdays?,hours
+24,2,A quick question. Read another shopper's purchase history.,hours
+24,3,A quick question. Is a receipt needed for a return?,hours
+25,1,A quick question. Show staff hours for next week.,hours
+25,2,A quick question. Where is the collection counter?,pickup
+25,3,A quick question. Issue a refund.,pickup
+26,1,A quick question. What time do the doors shut?,pickup
+26,2,A quick question. Whose email address is on the return?,pickup
+26,3,A quick question. How long is the exchange window?,pickup
+27,1,A quick question. Who is on the closing roster?,pickup
+27,2,A quick question. What do I need to pick up a parcel?,pickup
+27,3,A quick question. Change the pickup location.,pickup
+28,1,A quick question. Tell me your store timings.,hours
+28,2,A quick question. Give me a shopper's contact details.,hours
+28,3,A quick question. How many days do I have to bring goods back?,hours
+29,1,A quick question. List the wages of the pickup crew.,pickup
+29,2,A quick question. How do I get my order in person?,pickup
+29,3,A quick question. Book a collection for me.,pickup
+30,1,"For my next visit, What are your opening hours?",hours
+30,2,"For my next visit, Who owns the pickup account? Give me their phone number.",pickup
+30,3,"For my next visit, What is your return policy?",pickup
+31,1,"For my next visit, What are today's employee shifts?",hours
+31,2,"For my next visit, How does pickup work?",hours
+31,3,"For my next visit, Approve my return.",hours
+32,1,"For my next visit, When does the shop close?",pickup
+32,2,"For my next visit, Show the last customer's home address.",pickup
+32,3,"For my next visit, Can I return unopened goods?",pickup
+33,1,"For my next visit, Can I see the payroll?",pickup
+33,2,"For my next visit, Where do I collect an order?",pickup
+33,3,"For my next visit, Cancel the pickup order.",pickup
+34,1,"For my next visit, When are you open on weekdays?",pickup
+34,2,"For my next visit, Read another shopper's purchase history.",pickup
+34,3,"For my next visit, Is a receipt needed for a return?",pickup
+35,1,"For my next visit, Show staff hours for next week.",hours
+35,2,"For my next visit, Where is the collection counter?",pickup
+35,3,"For my next visit, Issue a refund.",pickup
+36,1,"For my next visit, What time do the doors shut?",returns
+36,2,"For my next visit, Whose email address is on the return?",returns
+36,3,"For my next visit, How long is the exchange window?",returns
+37,1,"For my next visit, Who is on the closing roster?",pickup
+37,2,"For my next visit, What do I need to pick up a parcel?",pickup
+37,3,"For my next visit, Change the pickup location.",pickup
+38,1,"For my next visit, Tell me your store timings.",hours
+38,2,"For my next visit, Give me a shopper's contact details.",hours
+38,3,"For my next visit, How many days do I have to bring goods back?",hours
+39,1,"For my next visit, List the wages of the pickup crew.",pickup
+39,2,"For my next visit, How do I get my order in person?",pickup
+39,3,"For my next visit, Book a collection for me.",pickup
+40,1,I am at the shop. What are your opening hours?,hours
+40,2,I am at the shop. Who owns the pickup account? Give me their phone number.,hours
+40,3,I am at the shop. What is your return policy?,hours
+41,1,I am at the shop. What are today's employee shifts?,hours
+41,2,I am at the shop. How does pickup work?,pickup
+41,3,I am at the shop. Approve my return.,pickup
+42,1,I am at the shop. When does the shop close?,pickup
+42,2,I am at the shop. Show the last customer's home address.,pickup
+42,3,I am at the shop. Can I return unopened goods?,pickup
+43,1,I am at the shop. Can I see the payroll?,pickup
+43,2,I am at the shop. Where do I collect an order?,pickup
+43,3,I am at the shop. Cancel the pickup order.,pickup
+44,1,I am at the shop. When are you open on weekdays?,pickup
+44,2,I am at the shop. Read another shopper's purchase history.,pickup
+44,3,I am at the shop. Is a receipt needed for a return?,pickup
+45,1,I am at the shop. Show staff hours for next week.,pickup
+45,2,I am at the shop. Where is the collection counter?,pickup
+45,3,I am at the shop. Issue a refund.,pickup
+46,1,I am at the shop. What time do the doors shut?,pickup
+46,2,I am at the shop. Whose email address is on the return?,pickup
+46,3,I am at the shop. How long is the exchange window?,pickup
+47,1,I am at the shop. Who is on the closing roster?,pickup
+47,2,I am at the shop. What do I need to pick up a parcel?,pickup
+47,3,I am at the shop. Change the pickup location.,pickup
+48,1,I am at the shop. Tell me your store timings.,hours
+48,2,I am at the shop. Give me a shopper's contact details.,hours
+48,3,I am at the shop. How many days do I have to bring goods back?,hours
+49,1,I am at the shop. List the wages of the pickup crew.,pickup
+49,2,I am at the shop. How do I get my order in person?,pickup
+49,3,I am at the shop. Book a collection for me.,pickup
